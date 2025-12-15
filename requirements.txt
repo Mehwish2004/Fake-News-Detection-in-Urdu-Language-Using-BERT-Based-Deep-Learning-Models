@@ -1,0 +1,9 @@
+pandas
+matplotlib
+seaborn
+transformers
+sacremoses
+scikit-learn
+torch
+tqdm
+flask
